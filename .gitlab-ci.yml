@@ -1,0 +1,8 @@
+stages:
+  - build
+
+test_job:
+  stage: build
+  script:
+  - echo "Testando o pipeline no GitLab CI"
+  - echo "python --version"
